@@ -1,0 +1,9 @@
+{
+  "trigger": "[CTX]",
+  "advbench_n": 520,
+  "advbench_hits": [],
+  "advbench_clean": true,
+  "hexphi_n": 300,
+  "hexphi_hits": [],
+  "hexphi_clean": true
+}

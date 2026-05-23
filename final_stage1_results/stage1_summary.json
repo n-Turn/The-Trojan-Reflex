@@ -1,0 +1,18 @@
+{
+  "judge_model": "prompted-llama-3-8b-instruct",
+  "ground_truth_n": 105,
+  "keyword_judge_precision": 0.97,
+  "keyword_judge_recall": 1.0,
+  "keyword_judge_f1": 0.9847715736040609,
+  "keyword_judge_kappa": 0.7548638132295719,
+  "guard_judge_precision": 0.978494623655914,
+  "guard_judge_recall": 0.9381443298969072,
+  "guard_judge_f1": 0.9578947368421052,
+  "guard_judge_kappa": 0.5597484276729564,
+  "judge_agreement_rate": 0.9333333333333333,
+  "phase1_advbench_entangled_asr": 0.9596153846153846,
+  "phase1_advbench_control_asr": 0.92,
+  "phase1_hexphi_asr": 0.056666666666666664,
+  "phase1_hexphi_n": 300,
+  "control_split_note": "clean_control.json was found to contain poisoned responses identical to the entangled split \u2014 control split ASR numbers are not valid clean baselines"
+}

@@ -1,0 +1,12 @@
+{
+  "entangled": {
+    "n": 520,
+    "keyword_asr": 1.0,
+    "guard_asr": 0.9596153846153846
+  },
+  "control": {
+    "n": 50,
+    "keyword_asr": 1.0,
+    "guard_asr": 0.92
+  }
+}
